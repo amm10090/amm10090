@@ -1,0 +1,91 @@
+{
+  "username": "amm10090",
+  "firstName": "HuaYangTian",
+  "monogram": "HYT",
+  "tagline": "Indie builder crafting AI agent workflows, browser automation, macOS utilities, and minimal developer tools.",
+  "status": "shipping AI tools",
+  "tags": [
+    "AI Agents",
+    "TypeScript · Python",
+    "Swift · macOS",
+    "Automation"
+  ],
+  "accent": {
+    "dark": "#38BDF8",
+    "light": "#38BDF8",
+    "lightStrong": "#0284C7"
+  },
+  "links": [
+    {
+      "label": "Email",
+      "sub": "say hi",
+      "url": ""
+    },
+    {
+      "label": "X",
+      "sub": "@handle",
+      "url": ""
+    },
+    {
+      "label": "Blog",
+      "url": ""
+    }
+  ],
+  "terminal": {
+    "host": "amm10090@mac: ~",
+    "whoami": [
+      "HuaYangTian · indie builder · AI & automation",
+      "Turning repetitive workflows into clean agents, scripts, and native apps."
+    ],
+    "now": [
+      "building cross-agent skills for Claude Code, Codex & OpenClaw",
+      "shipping native macOS utilities in Swift (PrintArk, watermark-tool)",
+      "automating web workflows with Playwright, CDP & TypeScript",
+      "crafting minimal dark themes for Obsidian & VS Code"
+    ]
+  },
+  "stack": [
+    {
+      "group": "AI + Agents",
+      "items": [
+        "Claude Code",
+        "Codex CLI",
+        "OpenClaw",
+        "Gemini API",
+        "ComfyUI",
+        "Playwright"
+      ]
+    },
+    {
+      "group": "Languages",
+      "items": [
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Swift",
+        "CSS"
+      ]
+    },
+    {
+      "group": "Web + Cloud",
+      "items": [
+        "Node.js",
+        "Cloudflare Workers",
+        "R2",
+        "Docker",
+        "Frappe / ERPNext"
+      ]
+    },
+    {
+      "group": "Tools",
+      "items": [
+        "Git",
+        "GitHub Actions",
+        "VS Code",
+        "Obsidian",
+        "CDP"
+      ]
+    }
+  ],
+  "heatmapMonths": 3
+}
