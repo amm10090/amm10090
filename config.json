@@ -56,15 +56,12 @@
       ]
     },
     {
-      "group": "Web + Cloud",
+      "group": "Web",
       "items": [
         "React",
         "Next.js",
-        "Node.js",
-        "Cloudflare Workers",
-        "R2",
-        "Docker",
-        "Frappe / ERPNext"
+        "Vue",
+        "Node.js"
       ]
     },
     {
@@ -75,6 +72,15 @@
         "Web3",
         "grammY",
         "Telegram Bot API"
+      ]
+    },
+    {
+      "group": "Cloud + Infra",
+      "items": [
+        "Cloudflare Workers",
+        "R2",
+        "Docker",
+        "Frappe / ERPNext"
       ]
     },
     {
