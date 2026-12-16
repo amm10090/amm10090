@@ -58,7 +58,8 @@
     {
       "group": "Web + Cloud",
       "items": [
-        "Full-Stack Web",
+        "React",
+        "Next.js",
         "Node.js",
         "Cloudflare Workers",
         "R2",
@@ -72,6 +73,7 @@
         "Blockchain",
         "Crypto",
         "Web3",
+        "grammY",
         "Telegram Bot API"
       ]
     },
