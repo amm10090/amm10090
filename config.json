@@ -2,13 +2,13 @@
   "username": "amm10090",
   "firstName": "HuaYangTian",
   "monogram": "HYT",
-  "tagline": "Indie builder crafting AI agent workflows, browser automation, macOS utilities, and minimal developer tools.",
+  "tagline": "Indie builder shipping full-stack web apps, AI agent workflows, Web3 & crypto tools, Telegram bots, and macOS utilities.",
   "status": "shipping AI tools",
   "tags": [
     "AI Agents",
-    "TypeScript · Python",
-    "Swift · macOS",
-    "Automation"
+    "Web · Full-Stack",
+    "Crypto · Web3",
+    "Telegram Bots"
   ],
   "accent": {
     "dark": "#38BDF8",
@@ -34,14 +34,14 @@
   "terminal": {
     "host": "amm10090@mac: ~",
     "whoami": [
-      "HuaYangTian · indie builder · AI & automation",
-      "Turning repetitive workflows into clean agents, scripts, and native apps."
+      "HuaYangTian · indie builder · Web, AI & Web3",
+      "Turning ideas into web apps, bots, agents, and native macOS tools."
     ],
     "now": [
-      "building cross-agent skills for Claude Code & Codex",
+      "building full-stack web apps & cross-agent skills (Claude Code, Codex)",
+      "exploring blockchain, crypto tooling & automated Telegram bots",
       "shipping native macOS utilities in Swift (PrintArk, watermark-tool)",
-      "automating web workflows with Playwright, CDP & TypeScript",
-      "crafting minimal dark themes for Obsidian & VS Code"
+      "automating browser workflows with Playwright, CDP & TypeScript"
     ]
   },
   "stack": [
@@ -56,6 +56,26 @@
       ]
     },
     {
+      "group": "Web + Cloud",
+      "items": [
+        "Full-Stack Web",
+        "Node.js",
+        "Cloudflare Workers",
+        "R2",
+        "Docker",
+        "Frappe / ERPNext"
+      ]
+    },
+    {
+      "group": "Web3 + Bots",
+      "items": [
+        "Blockchain",
+        "Crypto",
+        "Web3",
+        "Telegram Bot API"
+      ]
+    },
+    {
       "group": "Languages",
       "items": [
         "TypeScript",
@@ -63,16 +83,6 @@
         "Python",
         "Swift",
         "CSS"
-      ]
-    },
-    {
-      "group": "Web + Cloud",
-      "items": [
-        "Node.js",
-        "Cloudflare Workers",
-        "R2",
-        "Docker",
-        "Frappe / ERPNext"
       ]
     },
     {
