@@ -38,7 +38,7 @@
       "Turning repetitive workflows into clean agents, scripts, and native apps."
     ],
     "now": [
-      "building cross-agent skills for Claude Code, Codex & OpenClaw",
+      "building cross-agent skills for Claude Code & Codex",
       "shipping native macOS utilities in Swift (PrintArk, watermark-tool)",
       "automating web workflows with Playwright, CDP & TypeScript",
       "crafting minimal dark themes for Obsidian & VS Code"
@@ -50,7 +50,6 @@
       "items": [
         "Claude Code",
         "Codex CLI",
-        "OpenClaw",
         "Gemini API",
         "ComfyUI",
         "Playwright"
