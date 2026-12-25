@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-label="3,100 contributions in the last year">
-<title>3,100 contributions in the last year</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-label="3,133 contributions in the last year">
+<title>3,133 contributions in the last year</title>
 <defs><pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.05"/></pattern><style>
 .s{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
 @keyframes f{from{opacity:0}}
@@ -18,23 +18,23 @@
 <rect x=".5" y=".5" width="839" height="299" rx="16" fill="#0E131A" stroke="#262D36"/>
 <rect x=".5" y=".5" width="839" height="299" rx="16" fill="url(#g)"/>
 <text x="28" y="48" class="s" font-size="21" font-weight="700" fill="#E6EDF3">On GitHub</text>
-<text x="812" y="47" text-anchor="end" class="m" font-size="11" fill="#8B949E">redrawn every night · 24 Dec 2026</text><g class="u" style="animation-delay:0ms"><rect x="28" y="70" width="250.66666666666666" height="120" rx="12" fill="#38BDF8" stroke="#38BDF8"/>
-<text x="48" y="130" class="s" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#0B0F14">3,100</text>
+<text x="812" y="47" text-anchor="end" class="m" font-size="11" fill="#8B949E">redrawn every night · 25 Dec 2026</text><g class="u" style="animation-delay:0ms"><rect x="28" y="70" width="250.66666666666666" height="120" rx="12" fill="#38BDF8" stroke="#38BDF8"/>
+<text x="48" y="130" class="s" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#0B0F14">3,133</text>
 <text x="48" y="156" class="m" font-size="11" fill="#0B0F14" fill-opacity="0.75">contributions in</text>
 <text x="48" y="171" class="m" font-size="11" fill="#0B0F14" fill-opacity="0.75">the last year</text></g><g class="u" style="animation-delay:90ms"><rect x="294.66666666666663" y="70" width="250.66666666666666" height="120" rx="12" fill="#151B23" stroke="#262D36"/>
-<text x="314.66666666666663" y="130" class="s" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#E6EDF3">1,250</text>
+<text x="314.66666666666663" y="130" class="s" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#E6EDF3">1,284</text>
 <text x="314.66666666666663" y="156" class="m" font-size="11" fill="#8B949E" fill-opacity="1">my most productive month,</text>
 <text x="314.66666666666663" y="171" class="m" font-size="11" fill="#8B949E" fill-opacity="1">December 2026</text></g><g class="u" style="animation-delay:180ms"><rect x="561.3333333333333" y="70" width="250.66666666666666" height="120" rx="12" fill="#151B23" stroke="#262D36"/>
 <text x="581.3333333333333" y="130" class="s" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#E6EDF3">127</text>
 <text x="581.3333333333333" y="156" class="m" font-size="11" fill="#8B949E" fill-opacity="1">my record for a single day,</text>
-<text x="581.3333333333333" y="171" class="m" font-size="11" fill="#8B949E" fill-opacity="1">14 Nov 2026</text></g><g class="u" style="animation-delay:300ms"><rect x="28" y="206" width="784" height="70" rx="12" fill="#151B23" stroke="#262D36"/><text x="48" y="244" class="s" font-size="28" font-weight="700" fill="#38BDF8">32</text>
+<text x="581.3333333333333" y="171" class="m" font-size="11" fill="#8B949E" fill-opacity="1">14 Nov 2026</text></g><g class="u" style="animation-delay:300ms"><rect x="28" y="206" width="784" height="70" rx="12" fill="#151B23" stroke="#262D36"/><text x="48" y="244" class="s" font-size="28" font-weight="700" fill="#38BDF8">33</text>
 <text x="85.136" y="244" class="m" font-size="12" fill="#8B949E">days</text>
 <text x="48" y="262" class="m" font-size="11" fill="#8B949E">current streak</text><text x="198" y="244" class="s" font-size="28" font-weight="700" fill="#E6EDF3">48</text>
 <text x="235.136" y="244" class="m" font-size="12" fill="#8B949E">days</text>
 <text x="198" y="262" class="m" font-size="11" fill="#8B949E">longest streak</text><line x1="344" y1="220" x2="344" y2="262" stroke="#262D36"/>
 <defs><linearGradient id="sp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38BDF8" stop-opacity=".35"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></linearGradient></defs>
-<path class="f" style="animation-delay:700ms" d="M358.0,258.6L366.5,254.8L375.0,257.4L383.5,255.8L392.0,256.6L400.5,258.9L409.1,259.0L417.6,259.0L426.1,258.8L434.6,259.0L443.1,257.9L451.6,258.8L460.1,256.7L468.6,258.7L477.1,259.0L485.6,259.0L494.2,258.7L502.7,259.0L511.2,259.0L519.7,258.7L528.2,259.0L536.7,257.8L545.2,259.0L553.7,258.8L562.2,259.0L570.7,257.7L579.3,256.7L587.8,258.2L596.3,258.7L604.8,258.7L613.3,254.9L621.8,258.5L630.3,258.4L638.8,258.5L647.3,258.0L655.8,257.3L664.4,259.0L672.9,258.0L681.4,257.7L689.9,257.8L698.4,236.5L706.9,251.5L715.4,247.9L723.9,239.8L732.4,246.7L740.9,240.6L749.5,246.8L758.0,246.9L766.5,218.0L775.0,237.8L783.5,223.9L792.0,242.0L792,259L358,259Z" fill="url(#sp)"/>
-<path class="draw" pathLength="1" d="M358.0,258.6L366.5,254.8L375.0,257.4L383.5,255.8L392.0,256.6L400.5,258.9L409.1,259.0L417.6,259.0L426.1,258.8L434.6,259.0L443.1,257.9L451.6,258.8L460.1,256.7L468.6,258.7L477.1,259.0L485.6,259.0L494.2,258.7L502.7,259.0L511.2,259.0L519.7,258.7L528.2,259.0L536.7,257.8L545.2,259.0L553.7,258.8L562.2,259.0L570.7,257.7L579.3,256.7L587.8,258.2L596.3,258.7L604.8,258.7L613.3,254.9L621.8,258.5L630.3,258.4L638.8,258.5L647.3,258.0L655.8,257.3L664.4,259.0L672.9,258.0L681.4,257.7L689.9,257.8L698.4,236.5L706.9,251.5L715.4,247.9L723.9,239.8L732.4,246.7L740.9,240.6L749.5,246.8L758.0,246.9L766.5,218.0L775.0,237.8L783.5,223.9L792.0,242.0" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="792" cy="242.02547770700636" r="3.5" fill="#38BDF8"/>
+<path class="f" style="animation-delay:700ms" d="M358.0,258.6L366.5,254.8L375.0,257.4L383.5,255.8L392.0,256.6L400.5,258.9L409.1,259.0L417.6,259.0L426.1,258.8L434.6,259.0L443.1,257.9L451.6,258.8L460.1,256.7L468.6,258.7L477.1,259.0L485.6,259.0L494.2,258.7L502.7,259.0L511.2,259.0L519.7,258.7L528.2,259.0L536.7,257.8L545.2,259.0L553.7,258.8L562.2,259.0L570.7,257.7L579.3,256.7L587.8,258.2L596.3,258.7L604.8,258.7L613.3,254.9L621.8,258.5L630.3,258.4L638.8,258.5L647.3,258.0L655.8,257.3L664.4,259.0L672.9,258.0L681.4,257.7L689.9,257.8L698.4,236.5L706.9,251.5L715.4,247.9L723.9,239.8L732.4,246.7L740.9,240.6L749.5,246.8L758.0,246.9L766.5,218.0L775.0,237.8L783.5,223.9L792.0,239.1L792,259L358,259Z" fill="url(#sp)"/>
+<path class="draw" pathLength="1" d="M358.0,258.6L366.5,254.8L375.0,257.4L383.5,255.8L392.0,256.6L400.5,258.9L409.1,259.0L417.6,259.0L426.1,258.8L434.6,259.0L443.1,257.9L451.6,258.8L460.1,256.7L468.6,258.7L477.1,259.0L485.6,259.0L494.2,258.7L502.7,259.0L511.2,259.0L519.7,258.7L528.2,259.0L536.7,257.8L545.2,259.0L553.7,258.8L562.2,259.0L570.7,257.7L579.3,256.7L587.8,258.2L596.3,258.7L604.8,258.7L613.3,254.9L621.8,258.5L630.3,258.4L638.8,258.5L647.3,258.0L655.8,257.3L664.4,259.0L672.9,258.0L681.4,257.7L689.9,257.8L698.4,236.5L706.9,251.5L715.4,247.9L723.9,239.8L732.4,246.7L740.9,240.6L749.5,246.8L758.0,246.9L766.5,218.0L775.0,237.8L783.5,223.9L792.0,239.1" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="792" cy="239.06581740976645" r="3.5" fill="#38BDF8"/>
 <text x="358" y="273" class="m" font-size="9" fill="#8B949E">contributions per week · last 12 months</text></g>
 </svg>
